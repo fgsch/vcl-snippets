@@ -17,3 +17,5 @@ include "<path/to/file>";
 Alternatively copy and paste the code into the configuration.
 
 Please note that Varnish will concatenate the subroutines as they appear in the file so the order *does* matter.
+
+Please note that the `stale-if-error` snippet shortcuts `stale-while-revalidate`.
